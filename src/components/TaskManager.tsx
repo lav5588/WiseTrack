@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef } from 'react';
-import { Plus, Trash2, Clock, Bell, CalendarDays, Edit3 } from 'lucide-react';
+import  { useState, useEffect, useRef } from 'react';
+import { Plus, Trash2, Clock, Bell, Edit3 } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
